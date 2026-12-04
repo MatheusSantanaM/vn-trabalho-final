@@ -1,32 +1,54 @@
 [gd_scene format=3 uid="uid://de21381n1ps"]
 
-[node name="Menu" type="Node2D" unique_id=1213306176]
+[ext_resource type="Script" uid="uid://do8bdyshn528u" path="res://scenes/menu.gd" id="1_yqeox"]
 
-[node name="Label" type="Label" parent="." unique_id=1388086523]
-offset_left = 421.0
-offset_top = 69.0
-offset_right = 732.0
-offset_bottom = 186.0
-theme_override_font_sizes/font_size = 40
-text = "Nome do Jogo"
+[node name="Control" type="Control" unique_id=1426109150]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_yqeox")
 
-[node name="jogar" type="Button" parent="." unique_id=382248638]
-offset_left = 440.0
-offset_top = 286.0
-offset_right = 656.0
-offset_bottom = 371.0
+[node name="jogar" type="Button" parent="." unique_id=1150818788]
+layout_mode = 0
+offset_left = 439.0
+offset_top = 292.0
+offset_right = 711.0
+offset_bottom = 401.0
+theme_override_font_sizes/font_size = 27
 text = "Jogar"
 
-[node name="controles" type="Button" parent="." unique_id=1889481982]
-offset_left = 441.0
-offset_top = 405.0
-offset_right = 657.0
-offset_bottom = 495.0
+[node name="controles" type="Button" parent="." unique_id=1290389860]
+layout_mode = 0
+offset_left = 438.0
+offset_top = 429.0
+offset_right = 712.0
+offset_bottom = 531.0
 text = "Controles"
 
-[node name="creditos" type="Button" parent="." unique_id=2136606150]
-offset_left = 442.0
-offset_top = 520.0
-offset_right = 657.0
-offset_bottom = 609.0
-text = "Créditos"
+[node name="creditos" type="Button" parent="." unique_id=23758726]
+layout_mode = 0
+offset_left = 454.0
+offset_top = 546.0
+offset_right = 705.0
+offset_bottom = 632.0
+text = "Créditos
+"
+
+[node name="titulo" type="Label" parent="." unique_id=2117107639]
+layout_mode = 0
+offset_left = 386.0
+offset_top = 51.0
+offset_right = 770.0
+offset_bottom = 159.0
+theme_override_colors/font_color = Color(0.9254902, 0.09019608, 0.11372549, 1)
+theme_override_font_sizes/font_size = 50
+text = "Cão da Itaoca"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="pressed" from="jogar" to="." method="_on_jogar_pressed"]
+[connection signal="pressed" from="controles" to="." method="_on_controles_pressed"]
+[connection signal="pressed" from="creditos" to="." method="_on_creditos_pressed"]

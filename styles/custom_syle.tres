@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="DialogicStyle" format=3 uid="uid://bp2hu3u5j6k3g"]
+
+[ext_resource type="Script" uid="uid://bwg6yncmh2cml" path="res://addons/dialogic/Resources/dialogic_style_layer.gd" id="1_nb3li"]
+[ext_resource type="PackedScene" uid="uid://bquja8jyk8kbr" path="res://addons/dialogic/Modules/DefaultLayoutParts/Layer_VN_Textbox/vn_textbox_layer.tscn" id="2_ieeg6"]
+[ext_resource type="Script" uid="uid://dv08k6ljua6fm" path="res://addons/dialogic/Resources/dialogic_style.gd" id="2_nyivb"]
+
+[sub_resource type="Resource" id="Resource_ieeg6"]
+script = ExtResource("1_nb3li")
+
+[sub_resource type="Resource" id="Resource_rfe4q"]
+script = ExtResource("1_nb3li")
+scene = ExtResource("2_ieeg6")
+overrides = {
+"box_size": "Vector2(800, 50)",
+"text_size": "30.0"
+}
+
+[resource]
+script = ExtResource("2_nyivb")
+name = "custom_syle"
+layer_list = Array[String](["10"])
+layer_info = {
+"": SubResource("Resource_ieeg6"),
+"10": SubResource("Resource_rfe4q")
+}
+metadata/_latest_layer = "10"
