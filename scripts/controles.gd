@@ -13,7 +13,7 @@ const CONTROLES := [
 	["Avançar diálogo", "Enter  /  Espaço  /  Clique esquerdo"],
 	["Pular texto (segurar)", "Ctrl"],
 	["Avanço automático", "A"],
-	["Histórico de diálogos", "H  /  Roda do mouse para cima"],
+	["Histórico de diálogos", "H"],
 	["Esconder caixa de texto", "Clique direito"],
 	["Salvar / Carregar", "F5  /  F9"],
 	["Tela cheia", "F11"],

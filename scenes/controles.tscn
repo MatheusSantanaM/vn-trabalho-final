@@ -1,4 +1,4 @@
-[gd_scene load_steps=2 format=3]
+[gd_scene format=3]
 
 [ext_resource type="Script" path="res://scripts/controles.gd" id="1_ctrl"]
 
@@ -10,3 +10,149 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_ctrl")
+
+[node name="Fundo" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.05, 0.05, 0.09, 0.92)
+
+[node name="Centro" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Painel" type="PanelContainer" parent="Centro"]
+custom_minimum_size = Vector2(720, 0)
+layout_mode = 2
+
+[node name="Margem" type="MarginContainer" parent="Centro/Painel"]
+layout_mode = 2
+theme_override_constants/margin_left = 32
+theme_override_constants/margin_top = 32
+theme_override_constants/margin_right = 32
+theme_override_constants/margin_bottom = 32
+
+[node name="Caixa" type="VBoxContainer" parent="Centro/Painel/Margem"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="titulo" type="Label" parent="Centro/Painel/Margem/Caixa"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 36
+text = "CONTROLES"
+horizontal_alignment = 1
+
+[node name="separador1" type="HSeparator" parent="Centro/Painel/Margem/Caixa"]
+layout_mode = 2
+
+[node name="Grade" type="GridContainer" parent="Centro/Painel/Margem/Caixa"]
+layout_mode = 2
+theme_override_constants/h_separation = 48
+theme_override_constants/v_separation = 12
+columns = 2
+
+[node name="acao_avancar" type="Label" parent="Centro/Painel/Margem/Caixa/Grade"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Avançar diálogo"
+
+[node name="tecla_avancar" type="Label" parent="Centro/Painel/Margem/Caixa/Grade"]
+modulate = Color(1, 0.85, 0.5, 1)
+layout_mode = 2
+text = "Enter  /  Espaço  /  Clique esquerdo"
+horizontal_alignment = 2
+
+[node name="acao_pular" type="Label" parent="Centro/Painel/Margem/Caixa/Grade"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Pular texto (segurar)"
+
+[node name="tecla_pular" type="Label" parent="Centro/Painel/Margem/Caixa/Grade"]
+modulate = Color(1, 0.85, 0.5, 1)
+layout_mode = 2
+text = "Ctrl"
+horizontal_alignment = 2
+
+[node name="acao_auto" type="Label" parent="Centro/Painel/Margem/Caixa/Grade"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Avanço automático"
+
+[node name="tecla_auto" type="Label" parent="Centro/Painel/Margem/Caixa/Grade"]
+modulate = Color(1, 0.85, 0.5, 1)
+layout_mode = 2
+text = "A"
+horizontal_alignment = 2
+
+[node name="acao_historico" type="Label" parent="Centro/Painel/Margem/Caixa/Grade"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Histórico de diálogos"
+
+[node name="tecla_historico" type="Label" parent="Centro/Painel/Margem/Caixa/Grade"]
+modulate = Color(1, 0.85, 0.5, 1)
+layout_mode = 2
+text = "H"
+horizontal_alignment = 2
+
+[node name="acao_esconder" type="Label" parent="Centro/Painel/Margem/Caixa/Grade"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Esconder caixa de texto"
+
+[node name="tecla_esconder" type="Label" parent="Centro/Painel/Margem/Caixa/Grade"]
+modulate = Color(1, 0.85, 0.5, 1)
+layout_mode = 2
+text = "Clique direito"
+horizontal_alignment = 2
+
+[node name="acao_salvar" type="Label" parent="Centro/Painel/Margem/Caixa/Grade"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Salvar / Carregar"
+
+[node name="tecla_salvar" type="Label" parent="Centro/Painel/Margem/Caixa/Grade"]
+modulate = Color(1, 0.85, 0.5, 1)
+layout_mode = 2
+text = "F5  /  F9"
+horizontal_alignment = 2
+
+[node name="acao_tela" type="Label" parent="Centro/Painel/Margem/Caixa/Grade"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Tela cheia"
+
+[node name="tecla_tela" type="Label" parent="Centro/Painel/Margem/Caixa/Grade"]
+modulate = Color(1, 0.85, 0.5, 1)
+layout_mode = 2
+text = "F11"
+horizontal_alignment = 2
+
+[node name="acao_pausa" type="Label" parent="Centro/Painel/Margem/Caixa/Grade"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Menu de pausa"
+
+[node name="tecla_pausa" type="Label" parent="Centro/Painel/Margem/Caixa/Grade"]
+modulate = Color(1, 0.85, 0.5, 1)
+layout_mode = 2
+text = "Esc"
+horizontal_alignment = 2
+
+[node name="separador2" type="HSeparator" parent="Centro/Painel/Margem/Caixa"]
+layout_mode = 2
+
+[node name="voltar" type="Button" parent="Centro/Painel/Margem/Caixa"]
+custom_minimum_size = Vector2(160, 44)
+layout_mode = 2
+size_flags_horizontal = 4
+text = "Voltar"
+
+[connection signal="pressed" from="Centro/Painel/Margem/Caixa/voltar" to="." method="_on_voltar_pressed"]

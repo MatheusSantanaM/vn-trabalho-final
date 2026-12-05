@@ -13,27 +13,27 @@ script = ExtResource("1_yqeox")
 
 [node name="jogar" type="Button" parent="." unique_id=1150818788]
 layout_mode = 0
-offset_left = 439.0
-offset_top = 292.0
-offset_right = 711.0
-offset_bottom = 401.0
+offset_left = 476.0
+offset_top = 280.0
+offset_right = 666.0
+offset_bottom = 371.0
 theme_override_font_sizes/font_size = 27
 text = "Jogar"
 
 [node name="controles" type="Button" parent="." unique_id=1290389860]
 layout_mode = 0
-offset_left = 438.0
-offset_top = 429.0
-offset_right = 712.0
-offset_bottom = 531.0
+offset_left = 474.0
+offset_top = 382.0
+offset_right = 661.0
+offset_bottom = 459.0
 text = "Controles"
 
 [node name="creditos" type="Button" parent="." unique_id=23758726]
 layout_mode = 0
-offset_left = 454.0
-offset_top = 546.0
-offset_right = 705.0
-offset_bottom = 632.0
+offset_left = 477.0
+offset_top = 468.0
+offset_right = 661.0
+offset_bottom = 554.0
 text = "Créditos
 "
 
@@ -49,6 +49,15 @@ text = "Cão da Itaoca"
 horizontal_alignment = 1
 vertical_alignment = 1
 
+[node name="sair" type="Button" parent="." unique_id=99305495]
+layout_mode = 0
+offset_left = 482.0
+offset_top = 555.0
+offset_right = 648.0
+offset_bottom = 643.0
+text = "Sair"
+
 [connection signal="pressed" from="jogar" to="." method="_on_jogar_pressed"]
 [connection signal="pressed" from="controles" to="." method="_on_controles_pressed"]
 [connection signal="pressed" from="creditos" to="." method="_on_creditos_pressed"]
+[connection signal="pressed" from="sair" to="." method="_on_sair_pressed"]
