@@ -10,3 +10,36 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_fim")
+
+[node name="Centro" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Caixa" type="VBoxContainer" parent="Centro"]
+layout_mode = 2
+theme_override_constants/separation = 24
+
+[node name="titulo" type="Label" parent="Centro/Caixa"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.9254902, 0.09019608, 0.11372549, 1)
+theme_override_font_sizes/font_size = 50
+text = "Fim"
+horizontal_alignment = 1
+
+[node name="subtitulo" type="Label" parent="Centro/Caixa"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "Obrigado por jogar!"
+horizontal_alignment = 1
+
+[node name="voltar" type="Button" parent="Centro/Caixa"]
+custom_minimum_size = Vector2(260, 56)
+layout_mode = 2
+size_flags_horizontal = 4
+text = "Voltar ao menu"
+
+[connection signal="pressed" from="Centro/Caixa/voltar" to="." method="_on_voltar_pressed"]

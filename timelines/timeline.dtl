@@ -1,3 +1,4 @@
+set {sabe_da_voz} = false
 O paranormal não vem para nossa realidade de maneira fácil...
 Quando o fino véu que separa a nossa realidade daquilo que chamamos de Outro Lado começa a se rasgar, é quando fenômenos e aparições "intervém" no nosso cotidiano
 join roberto right
@@ -16,6 +17,17 @@ mikaely: Pelo visto a coisa é séria mesmo, diz ele que nem consegue mais ficar
 	leave mikaely
 	[wait time="1.0"]
 	jump Ato1/
-- Fazer mais perguntas sobre a assombração(WIP)
-	[end_timeline]
+- Fazer mais perguntas sobre a assombração
 	mikaely: Antes de eu ir, deixa eu ver o que mais ele sabe
+	*Mikaely digita rápido. A resposta chega em segundos*
+	roberto: Pelo amor de Deus, vem logo
+	mikaely: Calma. Me diz o que acontece quando ele aparece
+	roberto: Primeiro é um arranhão no chão, depois a voz. Ele chama com a voz de gente que eu conheço
+	roberto: Uma vez eu respondi. Naquela noite ele passou a arranhar do lado de dentro da porta do quarto
+	mikaely: Então regra número um. Se ele te chamar, você não responde. Nem que seja a voz da pessoa que você mais ama
+	roberto: Tá bom... Eu juro que não respondo
+	mikaely: Guarda isso. Já já eu chego
+	set {sabe_da_voz} = true
+	leave mikaely
+	[wait time="1.0"]
+	jump Ato1/

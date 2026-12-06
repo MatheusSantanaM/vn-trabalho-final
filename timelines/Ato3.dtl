@@ -1,0 +1,41 @@
+# ATO 3 - O Hospede
+*As lâmpadas estouram uma por uma e o escuro toma a sala*
+mikaely: Fica perto de mim. Não larga da minha sombra
+*Do fundo do corredor, uma voz doce e conhecida chama baixinho*
+*Beto... filho... vem cá, tá frio aqui*
+roberto: Essa voz... é a da minha mãe
+*A voz repete, mais perto, quase chorando*
+*Beto... por favor... vem...*
+if {sabe_da_voz}:
+	mikaely: Lembra da regra, Roberto. Não responde
+- Responder à voz | [quem="roberto"]
+	roberto: Mãe...? Eu tô aqui!
+	set {respondeu_voz} = true
+	*O silêncio que vem depois é pior que a voz*
+	mikaely: Roberto! Eu falei pra não responder!
+- Segurar a mão de Mikaely e ficar calado | [quem="roberto"]
+	*Roberto aperta a mão de Mikaely e morde o lábio para não responder*
+	mikaely: Isso. Fica comigo. Ela não existe mais
+
+*A forma surge devagar no fim do corredor. Um cão enorme, feito de fumaça e pelo queimado, com olhos de brasa*
+*Uma corrente grossa pende do seu pescoço e atravessa o assoalho, descendo em direção ao porão*
+mikaely: Aí está o Hóspede
+mikaely: Roberto, escuta. A gente tem poucos segundos. O que a gente faz?
+- Lutar juntos
+	mikaely: Então bora. Se é pra enfrentar, a gente enfrenta de pé
+	if {pista_coleira} and {vinculo} >= 2 and not {respondeu_voz}:
+		jump Final1/
+	else:
+		jump Final4/
+- Mandar Roberto fugir e enfrentar sozinha
+	mikaely: Sai daqui, Roberto! Esse trabalho é meu
+	if {pista_coleira}:
+		jump Final2/
+	else:
+		jump Final4/
+- Fugir juntos
+	mikaely: Não dá pra vencer isso agora. A porta, vai!
+	if not {respondeu_voz}:
+		jump Final3/
+	else:
+		jump Final4/

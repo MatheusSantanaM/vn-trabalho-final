@@ -1,8 +1,12 @@
 join mikaely left
 mikaely: Parece que é aqui
-mikaely: Parece bem macabro mesmo, deixa eu bater na porta *toc toc*
+mikaely: É uma casa bem macabra mesmo, deixa eu bater na porta *toc toc*
 [wait time="1.0"]
 *A porta se abre*
 join roberto right
-roberto: Boa noite, você
+roberto: Boa noite, você deve ser a Mikaely, né?
+mikaely: Boa noite, sou sim
+mikaely: Posso entrar?
+roberto: Claro, fique à vontade
 [wait time="1.0"]
+jump Ato2/

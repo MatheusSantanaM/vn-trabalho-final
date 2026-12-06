@@ -1,5 +1,7 @@
 [gd_scene format=3 uid="uid://kl821cicqr5u"]
 
+[ext_resource type="Script" uid="uid://eiekynus8jp3" path="res://scripts/creditos.gd" id="1_cred"]
+
 [node name="Creditos" type="Control" unique_id=1131997051]
 layout_mode = 3
 anchors_preset = 15
@@ -7,8 +9,72 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_cred")
 
-[node name="Label" type="Label" parent="." unique_id=646559709]
-layout_mode = 0
-offset_right = 40.0
-offset_bottom = 23.0
+[node name="Fundo" type="ColorRect" parent="." unique_id=1524306661]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.047058824, 0.050980393, 0.09019608, 1)
+
+[node name="Centro" type="CenterContainer" parent="." unique_id=71867828]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -3.0
+offset_top = -13.0
+offset_right = -3.0
+offset_bottom = -13.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Caixa" type="VBoxContainer" parent="Centro" unique_id=776206390]
+layout_mode = 2
+theme_override_constants/separation = 24
+
+[node name="titulo" type="Label" parent="Centro/Caixa" unique_id=1626018417]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.9254902, 0.09019608, 0.11372549, 1)
+theme_override_font_sizes/font_size = 50
+text = "Créditos"
+horizontal_alignment = 1
+
+[node name="texto" type="RichTextLabel" parent="Centro/Caixa" unique_id=2072189934]
+custom_minimum_size = Vector2(700, 0)
+layout_mode = 2
+theme_override_font_sizes/normal_font_size = 24
+bbcode_enabled = true
+text = "[center][color=#ffd980]Criado por[/color]
+Matheus Santana e Graziele Sousa
+
+[color=#ffd980]Programação[/color]
+Matheus Santana
+
+[color=#ffd980]Artes[/color]
+Graziele Sousa
+
+[color=#ffd980]Roteiro[/color]
+Matheus Santana e Graziele Sousa[/center]"
+fit_content = true
+scroll_active = false
+
+[node name="aviso" type="Label" parent="Centro/Caixa" unique_id=836134161]
+modulate = Color(1, 1, 1, 0.6)
+custom_minimum_size = Vector2(700, 0)
+layout_mode = 2
+text = "Esta é uma obra de ficção.
+Qualquer semelhança com pessoas ou eventos reais é mera coincidência."
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="voltar" type="Button" parent="Centro/Caixa" unique_id=352490907]
+custom_minimum_size = Vector2(200, 48)
+layout_mode = 2
+size_flags_horizontal = 4
+text = "Voltar ao menu"
+
+[connection signal="pressed" from="Centro/Caixa/voltar" to="." method="_on_voltar_pressed"]

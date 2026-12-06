@@ -1,0 +1,16 @@
+# FINAL 4 - O Hospede fica
+if {respondeu_voz}:
+	*Quando Roberto respondeu à voz, o Hóspede o marcou. A partir dali, ele sempre soube onde procurar*
+elif not {pista_coleira}:
+	*Ninguém sabia que o Hóspede estava preso à coleira no porão. Cada golpe de peixeira atravessava só fumaça*
+else:
+	*Os dois sabiam da corrente, mas não confiaram um no outro a tempo. Cada um tentou resolver do seu jeito, e o Hóspede percebeu*
+*O corredor se enche de sombra. Mikaely ainda tenta cortar a escuridão com a peixeira benzida*
+*A corrente se enrola no braço dela e a lâmina escapa da mão, tilintando no chão*
+mikaely: Roberto... corre...
+roberto: Eu não vou te deixar aqui
+*O ar some dos pulmões dos dois. A última luz da casa se apaga*
+[wait time="2.0"]
+*Dois dias depois, um vizinho estranha a porta aberta e o silêncio*
+*Ninguém encontra Roberto e Mikaely. Só se vê, no porão, duas coleiras novas ainda quentes, penduradas na corrente*
+*FINAL 4 - O Hóspede fica*

@@ -28,6 +28,12 @@ directories/dch_directory={
 }
 directories/dtl_directory={
 "Ato1": "res://timelines/Ato1.dtl",
+"Ato2": "res://timelines/Ato2.dtl",
+"Ato3": "res://timelines/Ato3.dtl",
+"Final1": "res://timelines/Final1.dtl",
+"Final2": "res://timelines/Final2.dtl",
+"Final3": "res://timelines/Final3.dtl",
+"Final4": "res://timelines/Final4.dtl",
 "timeline": "res://timelines/timeline.dtl"
 }
 layout/style_directory={
@@ -37,7 +43,12 @@ layout/style_directory={
 glossary/default_case_sensitive=true
 layout/style_list=["res://styles/VN Style.tres"]
 layout/default_style="res://styles/VN Style.tres"
-variables={}
+variables={
+"pista_coleira": false,
+"respondeu_voz": false,
+"sabe_da_voz": false,
+"vinculo": 0
+}
 text/letter_speed=0.01
 text/initial_text_reveal_skippable=true
 text/text_reveal_skip_delay=0.1
@@ -54,6 +65,7 @@ choices/delay=0.2
 choices/reveal_delay=0
 choices/reveal_by_input=false
 save/autosave_delay=60.0
+history/simple_history_enabled=true
 save/encryption_on_exports_only=true
 text/autopauses={}
 audio/channel_defaults={
@@ -70,7 +82,6 @@ audio/channel_defaults={
 "volume": 0.0
 }
 }
-history/simple_history_enabled=true
 
 [editor_plugins]
 

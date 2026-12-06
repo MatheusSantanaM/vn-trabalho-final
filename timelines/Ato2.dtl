@@ -1,0 +1,64 @@
+# ATO 2 - Dentro da casa
+set {vinculo} = 0
+set {pista_coleira} = false
+set {respondeu_voz} = false
+
+roberto: Pode ficar à vontade. Só não repara na bagunça, tem dias que eu mal consigo arrumar alguma coisa
+mikaely: Relaxa, já vi coisa pior que casa bagunçada
+*A porta se fecha atrás de Mikaely com um estalo seco*
+roberto: Foi assim que começou, sabe? Eu me mudei faz três meses. O aluguel era barato demais, hoje eu entendo o motivo
+roberto: No começo era só barulho. Arranhão no assoalho de madrugada, igual unha de bicho
+roberto: Depois vieram as vozes. Ele imita quem eu conheço. Já me chamou com a voz da minha mãe
+roberto: Eu parei de responder. Mas toda noite a voz chega mais perto
+if {sabe_da_voz}:
+	mikaely: Foi o que combinei contigo no telefone. Continua assim, aconteça o que acontecer
+mikaely: Então é isso. O Cão da Itaoca, ou o que sobrou da lenda
+mikaely: Minha avó dizia que o Tinhoso se hospedou numa casa dessas e nunca saiu direito. Pelo visto, ele arrumou outro endereço
+*Mikaely ajeita o patuá no pescoço e confere a peixeira na cintura*
+mikaely: Me conta tudo, Roberto. Desde o primeiro dia
+- Ouvir com calma, sem pressa
+	mikaely: Fala no seu tempo. Eu não tenho pressa nenhuma
+	roberto: Obrigado... Ninguém me escutou até agora. Acharam que eu tava maluco
+	set {vinculo} += 1
+- Ir direto ao ponto
+	mikaely: Preciso de fatos, Roberto. Onde ele aparece mais?
+	roberto: No corredor, no porão e no meu quarto. Principalmente de noite
+
+mikaely: Certo. Vamos ver o que essa casa esconde. Por onde a gente começa?
+- Descer ao porão
+	*O porão cheira a ferro e terra molhada*
+	mikaely: Olha isso...
+	*Uma coleira de ferro enferrujada, presa a uma corrente chumbada no chão. O metal está quente ao toque*
+	mikaely: Isso aqui é a âncora dele. Enquanto essa corrente estiver inteira, ele volta
+	roberto: Então é só quebrar?
+	mikaely: Só que ele não vai deixar a gente chegar perto de bobeira
+	set {pista_coleira} = true
+- Ver o quarto do Roberto
+	*A porta do quarto tem marcas de arranhão, por dentro*
+	roberto: Eu me trancava aqui e ele arranhava mesmo assim. Como se já estivesse dentro
+	*Na cabeceira, uma foto antiga de uma mulher sorrindo*
+	roberto: Minha mãe. Morreu no ano passado. Por isso a voz dela é a pior de todas
+	mikaely: Sinto muito, Roberto. Mas agora você não tá sozinho
+	set {vinculo} += 1
+- Ficar na sala vigiando a porta
+	*A casa fica em silêncio. Silêncio demais*
+	mikaely: Às vezes o melhor é deixar a coisa vir até a gente
+	*Algo arranha o forro do teto, bem devagar, e para*
+
+*As horas passam. O relógio da sala marca duas da manhã*
+*Roberto senta no sofá e fica olhando as próprias mãos*
+roberto: Eu já fui embora daqui três vezes. Voltei todas. Nem sei dizer por quê
+roberto: Acho que o que eu mais tenho medo é de ficar sozinho
+- Acolher o medo dele
+	mikaely: Você não precisa carregar isso sozinho. Eu tô aqui
+	roberto: Faz tempo que ninguém me diz isso
+	set {vinculo} += 1
+- Dizer que o medo alimenta a coisa
+	mikaely: O medo é o que alimenta aquilo, Roberto. Quanto mais você se encolhe, mais forte ele fica
+	roberto: Eu sei. Eu tento
+
+*Uma lâmpada pisca. O ar da sala esfria de repente*
+mikaely: Roberto, levanta devagar
+mikaely: Ele chegou
+[wait time="1.0"]
+jump Ato3/

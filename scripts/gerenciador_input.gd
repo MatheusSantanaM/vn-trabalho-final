@@ -2,7 +2,7 @@ extends Node
 ## Autoload: registra as ações de input do jogo e liga cada uma ao Dialogic 2.
 ## Os atalhos abaixo correspondem à lista exibida em scripts/controles.gd.
 
-const MenuPausa := preload("res://scripts/menu_pausa.gd")
+const MenuPausa := preload("res://scenes/menu_pausa.tscn")
 
 ## Se a ação já existir em Project Settings > Input Map, a sua é respeitada.
 const ACOES := {
@@ -32,6 +32,7 @@ func _ready() -> void:
 	# Antes de qualquer avanço de diálogo, o Dialogic avisa por este sinal
 	Dialogic.Inputs.dialogic_action_priority.connect(_ao_tentar_avancar)
 	Dialogic.timeline_ended.connect(func(): _caixa_escondida = false)
+	Dialogic.Choices.question_shown.connect(_ao_mostrar_escolhas)
 
 func _registrar_acoes() -> void:
 	for acao in ACOES:
@@ -127,10 +128,32 @@ func _ao_tentar_avancar() -> void:
 		Dialogic.Text.show_textbox()
 #endregion
 
+#region ESCOLHAS
+## Pinta o texto de cada escolha com a cor do personagem dono dela
+## (a cor definida no editor de personagens do Dialogic, a mesma do nome na caixa de texto).
+## Sem "quem" no .dtl, a escolha é da Mikaely (a protagonista).
+## No .dtl, para uma escolha do Roberto:   - Texto da escolha | [quem="roberto"]
+const DONO_PADRAO := "mikaely"
+
+func _ao_mostrar_escolhas(info: Dictionary) -> void:
+	for escolha in info.choices:
+		if not escolha.visible:
+			continue
+		var botao = Dialogic.Choices.get_choice_button(escolha.button_index)
+		var personagem = DialogicResourceUtil.get_character_resource(escolha.get("quem", DONO_PADRAO))
+		if botao == null or personagem == null:
+			continue
+		var cor: Color = personagem.color
+		botao.add_theme_color_override("font_color", cor)
+		# Ao passar o mouse, focar ou clicar, o texto clareia um pouco para dar retorno visual
+		for estado in ["font_hover_color", "font_focus_color", "font_pressed_color"]:
+			botao.add_theme_color_override(estado, cor.lightened(0.45))
+#endregion
+
 #region PAUSA
 func _abrir_pausa() -> void:
 	Dialogic.paused = true
-	_menu_pausa = MenuPausa.new()
+	_menu_pausa = MenuPausa.instantiate()
 	_menu_pausa.continuar_pedido.connect(_fechar_pausa)
 	_menu_pausa.menu_principal_pedido.connect(_voltar_ao_menu)
 	add_child(_menu_pausa)

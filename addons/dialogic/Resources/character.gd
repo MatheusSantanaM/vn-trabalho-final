@@ -3,7 +3,6 @@
 extends "res://addons/dialogic/Resources/dialogic_identifiable_resource.gd"
 class_name DialogicCharacter
 
-
 ## Resource that represents a character in dialog.
 ## Manages/contains portraits, custom info and translation of characters.
 
