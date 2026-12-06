@@ -1,4 +1,21 @@
-join mikaely left
-mikaely: Olá sou Mikaely Madeira
+O paranormal não vem para nossa realidade de maneira fácil...
+Quando o fino véu que separa a nossa realidade daquilo que chamamos de Outro Lado começa a se rasgar, é quando fenômenos e aparições "intervém" no nosso cotidiano
 join roberto right
-roberto: Sou Roberto Pinheiro
+roberto: Tem alguma coisa muito estranha nessa casa, preciso chamar alguém pra me ajudar
+leave roberto
+[wait time="1.0"]
+join mikaely left
+mikaely: Nada acontecendo por aqui ultimamente, to precisando de alguma coisa pra fazer
+*Telefone toca*
+mikaely: Que estranho o telefone tocando essas hora da noite, deixa eu ver quem é
+*Mikaely abre uma mensagem*
+mikaely: Uma casa mal-assombrada ein...
+mikaely: Pelo visto a coisa é séria mesmo, diz ele que nem consegue mais ficar na casa sozinho
+- Ir Imediatamente
+	mikaely: Melhor eu não perder tempo, preciso ir o mais rápido possível
+	leave mikaely
+	[wait time="1.0"]
+	jump Ato1/
+- Fazer mais perguntas sobre a assombração(WIP)
+	[end_timeline]
+	mikaely: Antes de eu ir, deixa eu ver o que mais ele sabe

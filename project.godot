@@ -27,6 +27,7 @@ directories/dch_directory={
 "roberto": "res://characters/roberto.dch"
 }
 directories/dtl_directory={
+"Ato1": "res://timelines/Ato1.dtl",
 "timeline": "res://timelines/timeline.dtl"
 }
 layout/style_directory={
