@@ -1,7 +1,9 @@
 # FINAL 2 - Rotina
+set {final_alcancado} = 2
 roberto: Eu não vou te deixar sozinha
 mikaely: Vai sim. Você já enfrentou medo demais por uma noite só. Deixa o resto comigo
 *Roberto hesita, aperta o braço de Mikaely e corre para a porta da frente*
+leave roberto
 *Mikaely encara o Hóspede sozinha. Ele avança, e ela avança também*
 *A luta é feia e longa. Quando o cão morde o braço dela, Mikaely cai de joelhos, mas rasteja até o porão*
 *Ela encontra a coleira e a corrente. Com a peixeira benzida, bate até o ferro ceder*
@@ -9,14 +11,18 @@ mikaely: Vai sim. Você já enfrentou medo demais por uma noite só. Deixa o res
 [wait time="1.0"]
 *Na calçada, Roberto vê as janelas se acenderem uma a uma e depois se apagarem de vez*
 *Mikaely sai pela porta da frente amparando o próprio braço, o chapéu de couro torto na cabeça*
+join roberto right
 roberto: Você tá viva... Obrigado. Eu nunca vou conseguir agradecer
 mikaely: Não precisa. É o trabalho
 roberto: E agora?
 mikaely: Agora você vende essa casa, arruma um lugar normal e dorme a noite inteira
 *Mikaely tira o chapéu num gesto de despedida e segue pela rua ainda escura*
+leave mikaely
+leave roberto
 [wait time="1.0"]
+join mikaely center
 *Semanas depois, na sua casa, ela limpa a peixeira e pendura o patuá no mesmo prego de sempre*
 *O telefone toca. Uma nova mensagem. Outro caso, outra casa, outro medo*
 mikaely: Nada acontecendo por aqui ultimamente... Era bom demais pra durar
 *Ela pega o chapéu e sai, sem olhar para trás*
-*FINAL 2 - Rotina*
+leave mikaely

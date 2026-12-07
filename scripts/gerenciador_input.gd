@@ -4,19 +4,6 @@ extends Node
 
 const MenuPausa := preload("res://scenes/menu_pausa.tscn")
 
-## Se a ação já existir em Project Settings > Input Map, a sua é respeitada.
-const ACOES := {
-	"auto_avanco":     {"teclas": [KEY_A]},
-	"pular_texto":     {"teclas": [KEY_CTRL]},
-	"esconder_caixa":  {"mouse":  [MOUSE_BUTTON_RIGHT]},
-	"historico":       {"teclas": [KEY_H]},
-	"pausa":           {"teclas": [KEY_ESCAPE]},
-	"salvar_rapido":   {"teclas": [KEY_F5]},
-	"carregar_rapido": {"teclas": [KEY_F9]},
-	"tela_cheia":      {"teclas": [KEY_F11]},
-}
-
-const SLOT_RAPIDO := "rapido"
 const CENA_MENU := "res://scenes/menu.tscn"
 
 ## true enquanto o jogador sai para o menu pelo menu de pausa
@@ -28,26 +15,10 @@ var _menu_pausa: CanvasLayer = null
 var _caixa_escondida := false
 
 func _ready() -> void:
-	_registrar_acoes()
 	# Antes de qualquer avanço de diálogo, o Dialogic avisa por este sinal
 	Dialogic.Inputs.dialogic_action_priority.connect(_ao_tentar_avancar)
 	Dialogic.timeline_ended.connect(func(): _caixa_escondida = false)
 	Dialogic.Choices.question_shown.connect(_ao_mostrar_escolhas)
-
-func _registrar_acoes() -> void:
-	for acao in ACOES:
-		if InputMap.has_action(acao):
-			continue
-		InputMap.add_action(acao)
-		var dados: Dictionary = ACOES[acao]
-		for tecla in dados.get("teclas", []):
-			var e := InputEventKey.new()
-			e.keycode = tecla
-			InputMap.action_add_event(acao, e)
-		for botao in dados.get("mouse", []):
-			var m := InputEventMouseButton.new()
-			m.button_index = botao
-			InputMap.action_add_event(acao, m)
 
 func _pausado() -> bool:
 	return _menu_pausa != null
@@ -58,9 +29,6 @@ func _historico_aberto() -> bool:
 	return Dialogic.paused and not _pausado()
 
 func _input(event: InputEvent) -> void:
-	# Funciona em qualquer cena, inclusive no menu
-	if event.is_action_pressed("tela_cheia"):
-		_alternar_tela_cheia()
 
 	# Soltar a tecla sempre desliga o skip, mesmo se o diálogo acabou
 	if event.is_action_released("pular_texto"):
@@ -100,13 +68,8 @@ func _input(event: InputEvent) -> void:
 		Dialogic.Inputs.auto_skip.enabled = true
 	elif event.is_action_pressed("auto_avanco"):
 		Dialogic.Inputs.auto_advance.enabled_forced = not Dialogic.Inputs.auto_advance.enabled_forced
-	elif event.is_action_pressed("esconder_caixa"):
+	elif event.is_action_pressed("esconder_dialogo"):
 		_alternar_caixa()
-	elif event.is_action_pressed("salvar_rapido"):
-		Dialogic.Save.save(SLOT_RAPIDO)
-	elif event.is_action_pressed("carregar_rapido"):
-		if Dialogic.Save.has_slot(SLOT_RAPIDO):
-			Dialogic.Save.load(SLOT_RAPIDO)
 
 #region CAIXA DE TEXTO
 func _alternar_caixa() -> void:
@@ -176,9 +139,3 @@ func _desligar_skip_e_auto() -> void:
 	Dialogic.Inputs.auto_skip.enabled = false
 	Dialogic.Inputs.auto_advance.enabled_forced = false
 #endregion
-
-func _alternar_tela_cheia() -> void:
-	if DisplayServer.window_get_mode() == DisplayServer.WINDOW_MODE_FULLSCREEN:
-		DisplayServer.window_set_mode(DisplayServer.WINDOW_MODE_WINDOWED)
-	else:
-		DisplayServer.window_set_mode(DisplayServer.WINDOW_MODE_FULLSCREEN)

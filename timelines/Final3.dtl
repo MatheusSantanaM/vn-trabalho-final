@@ -1,4 +1,5 @@
 # FINAL 3 - Nao olha pra tras
+set {final_alcancado} = 3
 *Mikaely agarra o braço de Roberto e os dois correm pelo corredor escuro*
 *Atrás deles, o Hóspede uiva e a corrente raspa no assoalho*
 *A porta da frente parece mais longe a cada passo*
@@ -14,6 +15,6 @@ mikaely: Mas hoje eu tinha alguma coisa pra proteger
 roberto: Pra onde a gente vai?
 mikaely: Pra qualquer lugar onde ninguém te chame com a voz de ninguém
 *A cabeça de Roberto descansa no ombro dela. Pela primeira vez em meses, ele dorme sem medo*
+leave --All--
 [wait time="1.0"]
 *Meses depois, uma família nova aluga a casa na Itaoca. O aluguel é barato demais*
-*FINAL 3 - Não olha pra trás*

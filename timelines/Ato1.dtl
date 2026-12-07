@@ -1,7 +1,9 @@
 join mikaely left
 mikaely: Parece que é aqui
 mikaely: É uma casa bem macabra mesmo, deixa eu bater na porta *toc toc*
+audio "res://audios/knock_door.mp3" [bus="Efeitos"]
 [wait time="1.0"]
+audio "res://audios/door_opening.mp3" [bus="Efeitos"]
 *A porta se abre*
 join roberto right
 roberto: Boa noite, você deve ser a Mikaely, né?

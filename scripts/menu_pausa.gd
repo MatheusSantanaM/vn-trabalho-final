@@ -13,5 +13,11 @@ func _on_continuar_pressed() -> void:
 	continuar_pedido.emit()
 
 
+func _on_opcoes_pressed() -> void:
+	var opcoes := preload("res://scenes/opcoes_audio.tscn").instantiate()
+	opcoes.fechado.connect($Centro/Painel/Margem/Caixa/opcoes.grab_focus)
+	add_child(opcoes)
+
+
 func _on_menu_pressed() -> void:
 	menu_principal_pedido.emit()

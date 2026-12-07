@@ -52,6 +52,11 @@ custom_minimum_size = Vector2(0, 48)
 layout_mode = 2
 text = "Continuar"
 
+[node name="opcoes" type="Button" parent="Centro/Painel/Margem/Caixa"]
+custom_minimum_size = Vector2(0, 48)
+layout_mode = 2
+text = "Áudio"
+
 [node name="menu" type="Button" parent="Centro/Painel/Margem/Caixa"]
 custom_minimum_size = Vector2(0, 48)
 layout_mode = 2
@@ -59,3 +64,4 @@ text = "Menu principal"
 
 [connection signal="pressed" from="Centro/Painel/Margem/Caixa/continuar" to="." method="_on_continuar_pressed"]
 [connection signal="pressed" from="Centro/Painel/Margem/Caixa/menu" to="." method="_on_menu_pressed"]
+[connection signal="pressed" from="Centro/Painel/Margem/Caixa/opcoes" to="." method="_on_opcoes_pressed"]
