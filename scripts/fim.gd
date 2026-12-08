@@ -3,7 +3,7 @@ extends Control
 ## Nome de cada final. O número vem da variável final_alcancado, definida em cada FinalN.dtl.
 const FINAIS := {
 	1: "Mãos que não soltam",
-	2: "Rotina",
+	2: "De Volta à Rotina",
 	3: "Não olha pra trás",
 	4: "O Hóspede fica",
 }

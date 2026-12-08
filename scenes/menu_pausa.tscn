@@ -1,13 +1,12 @@
-[gd_scene format=3]
+[gd_scene format=3 uid="uid://cjnxy2y06s6xe"]
 
-[ext_resource type="Script" path="res://scripts/menu_pausa.gd" id="1_pausa"]
+[ext_resource type="Script" uid="uid://m03k82ct8gf5" path="res://scripts/menu_pausa.gd" id="1_pausa"]
 
-[node name="MenuPausa" type="CanvasLayer"]
+[node name="MenuPausa" type="CanvasLayer" unique_id=1065345846]
 layer = 100
 script = ExtResource("1_pausa")
 
-[node name="Fundo" type="ColorRect" parent="."]
-layout_mode = 1
+[node name="Fundo" type="ColorRect" parent="." unique_id=1105955306]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
@@ -15,53 +14,53 @@ grow_horizontal = 2
 grow_vertical = 2
 color = Color(0.05, 0.05, 0.09, 0.85)
 
-[node name="Centro" type="CenterContainer" parent="."]
-layout_mode = 1
+[node name="Centro" type="CenterContainer" parent="." unique_id=2032621519]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="Painel" type="PanelContainer" parent="Centro"]
+[node name="Painel" type="PanelContainer" parent="Centro" unique_id=466193612]
 custom_minimum_size = Vector2(420, 0)
 layout_mode = 2
 
-[node name="Margem" type="MarginContainer" parent="Centro/Painel"]
+[node name="Margem" type="MarginContainer" parent="Centro/Painel" unique_id=622440002]
 layout_mode = 2
 theme_override_constants/margin_left = 32
 theme_override_constants/margin_top = 32
 theme_override_constants/margin_right = 32
 theme_override_constants/margin_bottom = 32
 
-[node name="Caixa" type="VBoxContainer" parent="Centro/Painel/Margem"]
+[node name="Caixa" type="VBoxContainer" parent="Centro/Painel/Margem" unique_id=413283313]
 layout_mode = 2
 theme_override_constants/separation = 16
 
-[node name="titulo" type="Label" parent="Centro/Painel/Margem/Caixa"]
+[node name="titulo" type="Label" parent="Centro/Painel/Margem/Caixa" unique_id=1579739244]
 layout_mode = 2
+theme_override_colors/font_color = Color(0.5411765, 0.023529412, 0.043137256, 1)
 theme_override_font_sizes/font_size = 36
 text = "PAUSA"
 horizontal_alignment = 1
 
-[node name="separador" type="HSeparator" parent="Centro/Painel/Margem/Caixa"]
+[node name="separador" type="HSeparator" parent="Centro/Painel/Margem/Caixa" unique_id=832947872]
 layout_mode = 2
 
-[node name="continuar" type="Button" parent="Centro/Painel/Margem/Caixa"]
+[node name="continuar" type="Button" parent="Centro/Painel/Margem/Caixa" unique_id=578221646]
 custom_minimum_size = Vector2(0, 48)
 layout_mode = 2
 text = "Continuar"
 
-[node name="opcoes" type="Button" parent="Centro/Painel/Margem/Caixa"]
+[node name="opcoes" type="Button" parent="Centro/Painel/Margem/Caixa" unique_id=1374521352]
 custom_minimum_size = Vector2(0, 48)
 layout_mode = 2
 text = "Áudio"
 
-[node name="menu" type="Button" parent="Centro/Painel/Margem/Caixa"]
+[node name="menu" type="Button" parent="Centro/Painel/Margem/Caixa" unique_id=876369630]
 custom_minimum_size = Vector2(0, 48)
 layout_mode = 2
 text = "Menu principal"
 
 [connection signal="pressed" from="Centro/Painel/Margem/Caixa/continuar" to="." method="_on_continuar_pressed"]
-[connection signal="pressed" from="Centro/Painel/Margem/Caixa/menu" to="." method="_on_menu_pressed"]
 [connection signal="pressed" from="Centro/Painel/Margem/Caixa/opcoes" to="." method="_on_opcoes_pressed"]
+[connection signal="pressed" from="Centro/Painel/Margem/Caixa/menu" to="." method="_on_menu_pressed"]

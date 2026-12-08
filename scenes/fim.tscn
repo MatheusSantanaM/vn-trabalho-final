@@ -54,7 +54,7 @@ theme_override_constants/separation = 24
 
 [node name="titulo" type="Label" parent="Centro/Caixa" unique_id=451646073]
 layout_mode = 2
-theme_override_colors/font_color = Color(0.9254902, 0.09019608, 0.11372549, 1)
+theme_override_colors/font_color = Color(0.5411765, 0.023529412, 0.043137256, 1)
 theme_override_font_sizes/font_size = 50
 text = "Fim"
 horizontal_alignment = 1
@@ -62,7 +62,7 @@ horizontal_alignment = 1
 [node name="bad_ending" type="Label" parent="Centro/Caixa" unique_id=1557871618]
 visible = false
 layout_mode = 2
-theme_override_colors/font_color = Color(0.8, 0, 0.05, 1)
+theme_override_colors/font_color = Color(0.5411765, 0.023529412, 0.043137256, 1)
 theme_override_font_sizes/font_size = 36
 text = "Final Ruim"
 horizontal_alignment = 1

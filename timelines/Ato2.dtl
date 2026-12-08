@@ -1,4 +1,5 @@
 # ATO 2 - Dentro da casa
+[background arg="#250000ff" fade="0.0"]
 set {vinculo} = 0
 set {pista_coleira} = false
 set {respondeu_voz} = false
