@@ -1,4 +1,5 @@
 # FINAL 4 - O Hospede fica
+set {final_alcancado} = 4.0
 if {respondeu_voz}:
 	*Quando Roberto respondeu à voz, o Hóspede o marcou. A partir dali, ele sempre soube onde procurar*
 elif not {pista_coleira}:

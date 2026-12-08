@@ -6,11 +6,13 @@ signal fechado
 
 
 func _ready() -> void:
+	%slider_master.set_value_no_signal(Volume.obter(Volume.BUS_MASTER))
 	%slider_musica.set_value_no_signal(Volume.obter(Volume.BUS_MUSICA))
 	%slider_efeitos.set_value_no_signal(Volume.obter(Volume.BUS_EFEITOS))
+	%valor_master.text = _percentual(%slider_master.value)
 	%valor_musica.text = _percentual(%slider_musica.value)
 	%valor_efeitos.text = _percentual(%slider_efeitos.value)
-	%slider_musica.grab_focus()
+	%slider_master.grab_focus()
 
 
 # _input (e não _unhandled_input) para o Esc fechar só esta tela e não a pausa por baixo
@@ -19,6 +21,9 @@ func _input(event: InputEvent) -> void:
 		get_viewport().set_input_as_handled()
 		_on_voltar_pressed()
 
+func _on_slider_master_value_changed(valor: float) -> void:
+	Volume.definir(Volume.BUS_MASTER, valor)
+	%valor_master.text = _percentual(valor)
 
 func _on_slider_musica_value_changed(valor: float) -> void:
 	Volume.definir(Volume.BUS_MUSICA, valor)

@@ -1,14 +1,20 @@
 [gd_scene format=3 uid="uid://de21381n1ps"]
 
 [ext_resource type="Script" uid="uid://e48x83utfhrl" path="res://scripts/menu.gd" id="1_yqeox"]
+[ext_resource type="Shader" uid="uid://c51qe18be0458" path="res://shaders/vinheta.gdshader" id="2_vjb58"]
 
-[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_focus"]
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_con2f"]
+shader = ExtResource("2_vjb58")
+shader_parameter/cor = Color(0.06, 0, 0.02, 1)
+shader_parameter/intensidade = 0.8
+shader_parameter/raio = 0.5
+shader_parameter/suavidade = 0.6
+shader_parameter/velocidade = 0.35
+shader_parameter/pulso = 0.12
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hover"]
-content_margin_left = 12.0
-bg_color = Color(0, 0, 0, 0.470588)
-border_width_left = 4
-border_color = Color(0.9254902, 0.09019608, 0.11372549, 1)
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_vjb58"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_con2f"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_normal"]
 
@@ -22,8 +28,8 @@ Button/colors/font_outline_color = Color(0, 0, 0, 1)
 Button/colors/font_pressed_color = Color(0.5622886, 0.044356674, 0.05856464, 1)
 Button/constants/outline_size = 4
 Button/font_sizes/font_size = 28
-Button/styles/focus = SubResource("StyleBoxEmpty_focus")
-Button/styles/hover = SubResource("StyleBoxFlat_hover")
+Button/styles/focus = SubResource("StyleBoxEmpty_vjb58")
+Button/styles/hover = SubResource("StyleBoxEmpty_con2f")
 Button/styles/normal = SubResource("StyleBoxEmpty_normal")
 Button/styles/pressed = SubResource("StyleBoxEmpty_pressed")
 
@@ -35,6 +41,25 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_yqeox")
+
+[node name="Fundo" type="ColorRect" parent="." unique_id=688987162]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.048324652, 0.043437146, 0.13715726, 1)
+
+[node name="vinheta" type="ColorRect" parent="." unique_id=1289323097]
+material = SubResource("ShaderMaterial_con2f")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
 
 [node name="titulo" type="Label" parent="." unique_id=2117107639]
 layout_mode = 1

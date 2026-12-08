@@ -18,7 +18,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-color = Color(0.047058824, 0.050980393, 0.09019608, 1)
+color = Color(0.047058824, 0.043137256, 0.13725491, 1)
 
 [node name="Centro" type="CenterContainer" parent="." unique_id=71867828]
 layout_mode = 1
@@ -38,7 +38,7 @@ theme_override_constants/separation = 24
 
 [node name="titulo" type="Label" parent="Centro/Caixa" unique_id=1626018417]
 layout_mode = 2
-theme_override_colors/font_color = Color(0.9254902, 0.09019608, 0.11372549, 1)
+theme_override_colors/font_color = Color(0.5411765, 0.023529412, 0.043137256, 1)
 theme_override_font_sizes/font_size = 50
 text = "Créditos"
 horizontal_alignment = 1
@@ -48,16 +48,16 @@ custom_minimum_size = Vector2(700, 0)
 layout_mode = 2
 theme_override_font_sizes/normal_font_size = 24
 bbcode_enabled = true
-text = "[center][color=#ffd980]Criado por[/color]
+text = "[center][color=8a060b]Criado por[/color]
 Matheus Santana e Graziele Sousa
 
-[color=#ffd980]Programação[/color]
+[color=8a060b]Programação[/color]
 Matheus Santana
 
-[color=#ffd980]Artes[/color]
+[color=8a060b]Artes[/color]
 Graziele Sousa
 
-[color=#ffd980]Roteiro[/color]
+[color=8a060b]Roteiro[/color]
 Matheus Santana e Graziele Sousa[/center]"
 fit_content = true
 scroll_active = false

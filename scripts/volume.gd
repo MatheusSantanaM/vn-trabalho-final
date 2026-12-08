@@ -3,6 +3,7 @@ extends Node
 ## Os buses "Musica" e "Efeitos" estão em res://default_bus_layout.tres.
 
 const ARQUIVO := "user://opcoes.cfg"
+const BUS_MASTER := "Master"
 const BUS_MUSICA := "Musica"
 const BUS_EFEITOS := "Efeitos"
 
@@ -10,6 +11,7 @@ const BUS_EFEITOS := "Efeitos"
 func _ready() -> void:
 	var cfg := ConfigFile.new()
 	cfg.load(ARQUIVO)  # se ainda não existir, usa o volume máximo
+	definir(BUS_MASTER, cfg.get_value("audio", BUS_MASTER, 1.0), false)
 	definir(BUS_MUSICA, cfg.get_value("audio", BUS_MUSICA, 1.0), false)
 	definir(BUS_EFEITOS, cfg.get_value("audio", BUS_EFEITOS, 1.0), false)
 
@@ -35,6 +37,7 @@ func obter(bus: String) -> float:
 
 func _salvar() -> void:
 	var cfg := ConfigFile.new()
+	cfg.set_value("audio", BUS_MASTER, obter(BUS_MASTER))
 	cfg.set_value("audio", BUS_MUSICA, obter(BUS_MUSICA))
 	cfg.set_value("audio", BUS_EFEITOS, obter(BUS_EFEITOS))
 	cfg.save(ARQUIVO)

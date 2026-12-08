@@ -52,6 +52,27 @@ theme_override_constants/h_separation = 24
 theme_override_constants/v_separation = 20
 columns = 3
 
+[node name="nome_master" type="Label" parent="Centro/Painel/Margem/Caixa/Grade"]
+layout_mode = 2
+text = "Volume geral"
+
+[node name="slider_master" type="HSlider" parent="Centro/Painel/Margem/Caixa/Grade"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(280, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+max_value = 1.0
+step = 0.05
+value = 1.0
+
+[node name="valor_master" type="Label" parent="Centro/Painel/Margem/Caixa/Grade"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(64, 0)
+layout_mode = 2
+text = "100%"
+horizontal_alignment = 2
+
 [node name="nome_musica" type="Label" parent="Centro/Painel/Margem/Caixa/Grade" unique_id=1242597506]
 layout_mode = 2
 text = "Trilha sonora"
@@ -107,6 +128,7 @@ text = "Voltar"
 stream = ExtResource("2_1gfsv")
 bus = &"Efeitos"
 
+[connection signal="value_changed" from="Centro/Painel/Margem/Caixa/Grade/slider_master" to="." method="_on_slider_master_value_changed"]
 [connection signal="value_changed" from="Centro/Painel/Margem/Caixa/Grade/slider_musica" to="." method="_on_slider_musica_value_changed"]
 [connection signal="drag_ended" from="Centro/Painel/Margem/Caixa/Grade/slider_efeitos" to="." method="_on_slider_efeitos_drag_ended"]
 [connection signal="value_changed" from="Centro/Painel/Margem/Caixa/Grade/slider_efeitos" to="." method="_on_slider_efeitos_value_changed"]
