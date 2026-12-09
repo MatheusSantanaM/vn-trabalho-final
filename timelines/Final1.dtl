@@ -24,7 +24,11 @@ roberto: Eu não tava sozinho. Eu sabia que você tava lá em cima
 mikaely: Essa casa agora é só tijolo e saudade. Você não precisa ficar nela
 roberto: Eu tava pensando em tomar um café. Se você aceitar
 mikaely: Aceito. E depois, quem sabe, mais um
+leave --All--
 [wait time="1.0"]
 *Seis meses depois*
+[background arg="#2b4923ff" fade="0.0"]
+join mikaely left
+join roberto right
 *Roberto e Mikaely dividem a varanda de uma casinha pequena, com um cachorro de verdade dormindo aos pés dos dois*
 *Nunca mais ouviram voz nenhuma que não fosse a do outro*
