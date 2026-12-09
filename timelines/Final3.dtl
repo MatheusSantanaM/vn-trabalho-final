@@ -6,11 +6,13 @@ set {final_alcancado} = 3
 roberto: Não para! Não para!
 *Mikaely arromba a porta com o ombro e os dois caem na calçada, ofegantes*
 *A porta bate sozinha atrás deles. Lá dentro, o uivo se prolonga e vira um riso baixo*
+leave nidere
 roberto: A gente deixou ele lá. Ele vai continuar
 mikaely: Vai. Eu nunca fugi de um caso na vida. Hoje foi a primeira vez
 mikaely: Mas hoje eu tinha alguma coisa pra proteger
 *Roberto ri, chora e ri de novo, tudo ao mesmo tempo. Mikaely segura a mão dele sem dizer nada*
 [wait time="1.0"]
+[background arg="#4a3a15ff" fade="0.0"]
 *O dia amanhece quando os dois embarcam no primeiro ônibus para longe da cidade*
 roberto: Pra onde a gente vai?
 mikaely: Pra qualquer lugar onde ninguém te chame com a voz de ninguém

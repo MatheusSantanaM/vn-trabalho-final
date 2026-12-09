@@ -1,6 +1,8 @@
 # ATO 3 - O Hospede
 *As lâmpadas estouram uma por uma e o escuro toma a sala*
 mikaely: Fica perto de mim. Não larga da minha sombra
+update mikaely leftmost
+update roberto left
 *Do fundo do corredor, uma voz doce e conhecida chama baixinho*
 *Beto... filho... vem cá, tá frio aqui*
 roberto: Essa voz... é a da minha mãe
@@ -16,6 +18,7 @@ if {sabe_da_voz}:
 - Segurar a mão de Mikaely e ficar calado | [quem="roberto"]
 	*Roberto aperta a mão de Mikaely e morde o lábio para não responder*
 	mikaely: Isso. Fica comigo. Ela não existe mais
+join nidere right
 
 *A forma surge devagar no fim do corredor. Um enorme cão atroz e desfigurado, com seu corpo completamente retorcido em uma forma bizarra com olhos vermelhos refletindo na escuridão, rosnados monstruosos distorcidos, como se estivessem invertidos de trás pra frente*
 *Uma corrente grossa pende do seu pescoço e atravessa o assoalho, descendo em direção ao porão*

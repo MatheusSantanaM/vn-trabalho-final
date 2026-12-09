@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://wxejjb2nrlob"]
+
+[ext_resource type="Script" uid="uid://cet0bhj4g2rk7" path="res://scripts/animated_portrait.gd" id="1_anim"]
+
+[node name="AnimatedPortrait" type="Node2D" unique_id=519716345]
+script = ExtResource("1_anim")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1061905719]
+centered = false

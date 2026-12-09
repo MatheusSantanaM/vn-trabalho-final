@@ -3,7 +3,7 @@ set {final_alcancado} = 1
 mikaely: Eu seguro ele. Você desce pro porão e quebra aquela corrente
 roberto: E se eu não conseguir?
 mikaely: Medo você vai ter, e vai fazer mesmo assim. Vai!
-*Mikaely avança com a peixeira benzida e o Hóspede ruge. A casa inteira treme*
+*Mikaely avança com a peixeira e o Hóspede ruge. A casa inteira treme*
 *Roberto corre escada abaixo, tropeçando no escuro, até o porão*
 *A coleira de ferro pulsa no chão como um coração*
 *Beto... não faz isso com a mamãe... fica...*
@@ -12,7 +12,10 @@ roberto: Ela descansou. E eu também vou descansar
 *Roberto ergue uma marreta velha e desce com toda a força sobre a corrente*
 *O ferro estala, racha e se parte em dois. O Hóspede solta um uivo que arranca o ar da casa*
 *No corredor, a sombra se desfaz em fumaça e cinza. Depois, só silêncio*
+leave nidere
 [wait time="1.0"]
+update mikaely left
+update roberto right
 *Os primeiros raios de sol atravessam as janelas. Pela primeira vez em meses, a casa é só uma casa*
 roberto: Acabou?
 mikaely: Acabou. E você quebrou a corrente sozinho, Roberto

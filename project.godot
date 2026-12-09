@@ -30,6 +30,7 @@ Volume="*uid://b861jrnu00dqi"
 
 directories/dch_directory={
 "mikaely": "res://characters/mikaely.dch",
+"nidere": "res://characters/nidere.dch",
 "roberto": "res://characters/roberto.dch"
 }
 directories/dtl_directory={
