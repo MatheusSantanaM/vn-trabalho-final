@@ -7,6 +7,8 @@ roberto: Não para! Não para!
 *Mikaely arromba a porta com o ombro e os dois caem na calçada, ofegantes*
 *A porta bate sozinha atrás deles. Lá dentro, o uivo se prolonga e vira um riso baixo*
 leave nidere
+update mikaely right [mirrored="false"]
+update roberto left [mirrored="false"]
 roberto: A gente deixou ele lá. Ele vai continuar
 mikaely: Vai. Eu nunca fugi de um caso na vida. Hoje foi a primeira vez
 mikaely: Mas hoje eu tinha alguma coisa pra proteger
