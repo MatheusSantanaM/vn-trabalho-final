@@ -1,14 +1,10 @@
 @tool
 extends DialogicPortrait
-## Portrait animado para o Dialogic usando AnimatedSprite2D.
-## Cada personagem aponta (no .dch) para um SpriteFrames diferente.
+
 
 @export_group("Main")
-## Caminho do recurso SpriteFrames (.tres) com os frames do personagem.
 @export_file("*.tres") var sprite_frames_path := ""
-## Nome da animação dentro do SpriteFrames que será tocada em loop.
 @export var animation_name := &"idle"
-## Velocidade da animação em frames por segundo (2.0 = troca de frame a cada 0.5s).
 @export_range(0.1, 30.0, 0.1) var fps := 2.0
 
 @onready var sprite: AnimatedSprite2D = $AnimatedSprite2D
@@ -35,7 +31,6 @@ func _update_portrait(passed_character: DialogicCharacter, passed_portrait: Stri
 	frames.set_animation_loop(anim, true)
 	sprite.animation = anim
 
-	# Garante que o pivô fique no centro-inferior, como o Dialogic espera.
 	sprite.centered = false
 	sprite.position = _frame_size() * Vector2(-0.5, -1)
 

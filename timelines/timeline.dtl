@@ -4,12 +4,12 @@ audio musica "res://audios/soundtrack.mp3" [bus="Musica"]
 O paranormal não vem para nossa realidade de maneira fácil...
 Quando o fino véu que separa a nossa realidade daquilo que chamamos de Outro Lado começa a se rasgar, é quando fenômenos e aparições "intervém" no nosso cotidiano
 [wait time="1.0"]
-join roberto right
+join roberto right [mirrored="true"]
 roberto: Tem alguma coisa muito estranha nessa casa, preciso chamar alguém pra me ajudar
 leave roberto
 [wait time="1.0"]
 [background arg="#665c00ff" fade="0.0"]
-join mikaely left
+join mikaely left [mirrored="true"]
 mikaely: Nada acontecendo por aqui ultimamente, to precisando de alguma coisa pra fazer
 audio "res://audios/notification.mp3" [bus="Efeitos"]
 *Telefone toca*

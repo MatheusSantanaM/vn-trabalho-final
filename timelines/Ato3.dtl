@@ -1,8 +1,8 @@
 # ATO 3 - O Hospede
 *As lâmpadas estouram uma por uma e o escuro toma a sala*
 mikaely: Fica perto de mim. Não larga da minha sombra
-update mikaely leftmost
-update roberto left
+update roberto leftmost [mirrored="false"]
+update mikaely left
 *Do fundo do corredor, uma voz doce e conhecida chama baixinho*
 *Beto... filho... vem cá, tá frio aqui*
 roberto: Essa voz... é a da minha mãe

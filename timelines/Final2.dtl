@@ -4,7 +4,7 @@ roberto: Eu não vou te deixar sozinha
 mikaely: Vai sim. Você já enfrentou medo demais por uma noite só. Deixa o resto comigo
 *Roberto hesita, aperta o braço de Mikaely e corre para a porta da frente*
 leave roberto
-update mikaely left
+update mikaely left [mirrored="true"]
 *Mikaely encara o Hóspede sozinha. Ele avança, e ela avança também*
 *A luta é feia e longa. Quando o cão morde o braço dela, Mikaely cai de joelhos, mas rasteja até o porão*
 *Ela encontra a coleira e a corrente. Com a peixeira benzida, bate até o ferro ceder*

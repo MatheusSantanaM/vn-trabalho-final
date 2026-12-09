@@ -15,7 +15,7 @@ roberto: Ela descansou. E eu também vou descansar
 leave nidere
 [wait time="1.0"]
 update mikaely left
-update roberto right
+update roberto right [mirrored="true"]
 *Os primeiros raios de sol atravessam as janelas. Pela primeira vez em meses, a casa é só uma casa*
 roberto: Acabou?
 mikaely: Acabou. E você quebrou a corrente sozinho, Roberto

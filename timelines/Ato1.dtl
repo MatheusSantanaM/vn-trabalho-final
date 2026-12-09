@@ -1,12 +1,12 @@
 [background arg="#061900ff" fade="0.0"]
-join mikaely left
+join mikaely left [mirrored="true"]
 mikaely: Parece que é aqui
 mikaely: É uma casa bem macabra mesmo, deixa eu bater na porta *toc toc*
 audio "res://audios/knock_door.mp3" [bus="Efeitos"]
 [wait time="1.0"]
 audio "res://audios/door_opening.mp3" [bus="Efeitos"]
 *A porta se abre*
-join roberto right
+join roberto right [mirrored="true"]
 roberto: Boa noite, você deve ser a Mikaely, né?
 mikaely: Boa noite, sou sim
 mikaely: Posso entrar?
